@@ -18,7 +18,7 @@ The beauty, jewellery and airline case studies use simulated operational data.
 
 ## Explore by topic
 
-- **Applied statistics** · [Diabetes classification](https://github.com/Sanaenajimi/Machine-Learning-Portfolio/blob/main/Logistic_Regression_Projects/Diabetes_Analysis.ipynb) · [Energy consumption regression](https://github.com/Sanaenajimi/Machine-Learning-Portfolio/blob/main/Multiple_Linear_Regression_Projects/Energy_consumption.ipynb) · [R analyses](https://github.com/Sanaenajimi/R-Analysis-Projects)
+- **Applied statistics** · [Diabetes classification](https://github.com/Sanaenajimi/diabetes-classification) · [Energy consumption regression](https://github.com/Sanaenajimi/energy-consumption-prediction) · [R analyses](https://github.com/Sanaenajimi/R-Analysis-Projects)
 - **Urban data** · [Smart City application](https://github.com/Sanaenajimi/Smart-City-Application) · [Data collection and API](https://github.com/Sanaenajimi/Smart-City-Project)
 - **Visual analysis** · [Data visualisation](https://github.com/Sanaenajimi/Data-Visualisation) · [PulmoIA report](https://github.com/Sanaenajimi/PulmoIA)
 - **Other projects** · [Nutrivision](https://github.com/Sanaenajimi/Nutrivision) · [Web scraping](https://github.com/Sanaenajimi/Webscraping-Project)
