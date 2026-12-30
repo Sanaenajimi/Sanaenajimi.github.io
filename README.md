@@ -6,15 +6,15 @@ I work on computer vision, forecasting and industrial automation. My background 
 
 ## Selected work
 
-| Project | Question | Methods |
-| --- | --- | --- |
-| [FocusLens](https://github.com/Sanaenajimi/focuslens_app) | How can a system distinguish a blink from prolonged eye closure? | CNN, MediaPipe, temporal analysis |
-| [SolarLens](https://github.com/Sanaenajimi/Solarlens) | Which parts of a solar panel image influence a prediction? | ResNet-50, Grad-CAM, ONNX |
-| [Beauty retail](https://github.com/Sanaenajimi/Dior_Sales_tracker) | How long do product launches sustain momentum? | Exponential smoothing, Kaplan–Meier |
-| [Client insights](https://github.com/Sanaenajimi/vca-client-insight-dashboard) | Which customer cohorts return? | SQL, retention, RFM segmentation |
-| [Flight delays](https://github.com/Sanaenajimi/AirFrance-Portfolio) | How should teams monitor delay risk? | Model monitoring, business analysis |
+| Project | Question | Methods | Live demo |
+| --- | --- | --- | --- |
+| [FocusLens](https://github.com/Sanaenajimi/focuslens_app) | How can a system distinguish a blink from prolonged eye closure? | CNN, MediaPipe, temporal analysis | [Open demo](https://sanaenajimi.github.io/focuslens_app/) |
+| [SolarLens](https://github.com/Sanaenajimi/Solarlens) | Which parts of a solar panel image influence a prediction? | ResNet-50, Grad-CAM, ONNX | [Open demo](https://sanaenajimi.github.io/Solarlens/) |
+| [Beauty retail](https://github.com/Sanaenajimi/Dior_Sales_tracker) | How long do product launches sustain momentum? | Exponential smoothing, Kaplan–Meier | [Open demo](https://sanaenajimi.github.io/Dior_Sales_tracker/) |
+| [Client insights](https://github.com/Sanaenajimi/vca-client-insight-dashboard) | Which customer cohorts return? | SQL, retention, RFM segmentation | [Open demo](https://sanaenajimi.github.io/vca-client-insight-dashboard/) |
+| [Flight delays](https://github.com/Sanaenajimi/AirFrance-Portfolio) | How should teams monitor delay risk? | Model monitoring, business analysis | [Open demo](https://sanaenajimi.github.io/AirFrance-Portfolio/) |
 
-The beauty, jewellery and airline case studies use simulated operational data.
+The beauty, jewellery and airline case studies use simulated operational data. FocusLens and SolarLens are experimental prototypes, not validated safety or inspection products.
 
 ## Explore by topic
 
