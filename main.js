@@ -244,7 +244,8 @@ const MOUTHS = {
 // SOUND ENGINE
 // ════════════════════════════════════════════════════
 let audioCtx = null;
-let soundEnabled = true;
+let soundEnabled = false;
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function getAC(){
   if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
@@ -289,6 +290,8 @@ window.toggleSound = function(){
   const btn = document.getElementById('sound-btn');
   btn.classList.toggle('muted', !soundEnabled);
   btn.innerHTML = soundEnabled ? SVG_SOUND_ON : SVG_SOUND_OFF;
+  btn.setAttribute('aria-pressed', String(soundEnabled));
+  btn.setAttribute('aria-label', soundEnabled ? 'Couper le son' : 'Activer le son');
   if(soundEnabled) playNote(262,0.15,0.13);
 };
 // ════════════════════════════════════════════════════
@@ -366,23 +369,6 @@ function stopTalk(el,type){
 // ════════════════════════════════════════════════════
 // SKILL DOTS
 // ════════════════════════════════════════════════════
-const SKILL_DATA={
-  'sd-py':89,'sd-sf':75,'sd-sql':69,'sd-etl':93,
-  'sd-pbi':95,'sd-dax':89,'sd-pq':85,'sd-gxp':90,
-  'sd-sk':84,'sd-xgb':82,'sd-cnn':76,'sd-rag':75,
-  'sd-react':76,'sd-cicd':72,'sd-docker':57,'sd-sap':80
-};
-function initSkillDots(){
-  Object.entries(SKILL_DATA).forEach(([id,lvl])=>{
-    const el=document.getElementById(id); if(!el)return;
-    const filled=Math.round(lvl/10);
-    for(let i=0;i<10;i++){
-      const d=document.createElement('div');
-      d.className='skill-dot'+(i<filled?' filled':'');
-      el.appendChild(d);
-    }
-  });
-}
 
 // ════════════════════════════════════════════════════
 // SCENE BACKGROUNDS
@@ -600,17 +586,17 @@ const SCRIPTS = {
     {
       step:'ACTE 2 · ANALYSE 💡',
       spk:'SANAE',
-      txt:"Je creuse le besoin : il faut alimenter les rapports tous les jours, mais sans ressource dédiée. Le scripting SAP est bloqué par la DSI. Ma solution : Python + OCR Tesseract pour lire l'écran et automatiser l'extraction jusqu'à Power BI."
+      txt:"Je creuse le besoin : il faut alimenter les rapports tous les jours, mais sans ressource dédiée. Ma solution : Python, PyAutoGUI et OCR Tesseract pour automatiser la collecte des données SAP et alimenter le reporting Power BI."
     },
     {
       step:'ACTE 3 · DÉVELOPPEMENT',
       spk:'SANAE · AU BUREAU',
-      txt:"PyAutoGUI pilote SAP, l'OCR détecte chaque champ, YAML configure les transactions IH06, IH08, MB51. L'export part directement vers SharePoint, et Power BI se branche par-dessus. ⚡"
+      txt:"PyAutoGUI automatise des interactions SAP, Tesseract extrait les informations visibles et une configuration YAML facilite la maintenance. Les résultats alimentent les rapports Power BI. ⚡"
     },
     {
       step:'ACTE 4 · LIVRAISON ✅',
       spk:'SANAE → ÉQUIPE GMAO',
-      txt:"Mission accomplie : dashboard Power BI en place, extractions automatiques chaque matin. 2h de travail manuel → 5 minutes. Zéro intervention, zéro erreur.",
+      txt:"L’automatisation des extractions SAP pour la GMAO réduit le temps de traitement quotidien de 90 minutes à 5 minutes, soit environ 94 % de gain de temps.",
       impact:true
     },
   ]},
@@ -620,17 +606,17 @@ const SCRIPTS = {
     {
       step:'ACTE 1 · LE DÉFI',
       spk:'MANAGER DATA & DIGITAL',
-      txt:"Sanae, avec la cession vers Adragos, on va perdre l'accès au data warehouse Sanofi. Il faut récupérer nos donnée. On a +26 rapports Power BI, près de 100 requêtes Snowflake. Manuellement, c'est des semaines..."
+      txt:"Avec la cession industrielle, l’équipe devait récupérer ses historiques Snowflake pour poursuivre son reporting de production."
     },
     {
       step:'ACTE 2 · LA SOLUTION ⚡',
       spk:'SANAE',
-      txt:"Laissez moi voir.. J'ai une solution ! J'automatise tout : je parse le code M de chaque rapport pour extraire les requêtes SQL, puis un script Python se connecte à Snowflake (contournement SSO), gère la mémoire en chunks et rapatrie des millions de lignes."
+      txt:"J'ai développé un script Python pour automatiser l’extraction de 96 requêtes SQL Snowflake et récupérer les historiques de production."
     },
     {
       step:'ACTE 3 · RÉSULTAT ✅',
       spk:'RÉSULTAT FINAL',
-      txt:"39h de travail manuel → 15 minutes de script. 96 requêtes traitées, 26 rapports migrés. Zéro perte de données, zéro interruption. L'équipe a repris l'activité immédiatement.",
+      txt:"L’extraction historique passe de 35 heures à 15 minutes (99,29 % de temps gagné), pour 96 requêtes SQL automatisées.",
       impact:true
     },
   ]},
@@ -640,17 +626,17 @@ const SCRIPTS = {
     {
       step:'ACTE 1 · LE TP',
       spk:'PROFESSEUR',
-      txt:"TP multimodal sur le dataset JSRT : détectez les nodules pulmonaires sur des radiographies thoraciques. Au moins 3 modèles à comparer, application déployée en production. Deadline : 2 semaines."
+      txt:"Projet pédagogique multimodal sur des radiographies et des données tabulaires : étudier la classification et les limites méthodologiques, sans prétention clinique."
     },
     {
       step:'ACTE 2 · PIPELINE ML',
       spk:'SANAE',
-      txt:"4 modèles testés : Random Forest, XGBoost, CNN custom et ResNet50 en transfer learning. Data augmentation, feature engineering et comparaison AUC / F1 / précision. Stack scikit-learn + PyTorch."
+      txt:"Comparaison de modèles tabulaires (Random Forest, XGBoost, régression logistique) et de deux CNN personnalisés : image seule et fusion image/tabulaire."
     },
     {
       step:'ACTE 3 · DEPLOYED ✅',
       spk:'RÉSULTAT',
-      txt:"ResNet50 sort gagnant. Application Streamlit déployée sur Render via CI/CD GitHub Actions : chaque push = déploiement auto. Détection en temps réel sur radio uploadée. 🏆",
+      txt:"Le rapport met en évidence des fuites et des limites dans les données tabulaires. Les résultats ne valident pas un outil de diagnostic. Étude expérimentale et rapport publics.",
       impact:true
     },
   ]},
@@ -670,7 +656,7 @@ const SCRIPTS = {
     {
       step:'ACTE 3 · LIVRÉ ✅',
       spk:'RÉSULTAT',
-      txt:"Application Streamlit complète : upload vidéo ou webcam, score d'attention /100 en direct, rapport JSON + timeline CSV + graphiques téléchargeables. Détection somnolence façon PERCLOS, standard utilisé par la NHTSA.",
+      txt:"Prototype de détection par CNN, signaux géométriques et analyse temporelle. Le rapport enregistré indique 98,08 % de rappel des yeux fermés sur images ; il ne valide pas les événements en conduite réelle et reste à reproduire indépendamment.",
       impact:true
     },
   ]},
@@ -685,12 +671,12 @@ const SCRIPTS = {
     {
       step:'ACTE 2 · MODÈLE & DASHBOARD ⚡',
       spk:'SANAE · EN DÉVELOPPEMENT',
-      txt:"ResNet-50 + bloc d'attention Squeeze-and-Excitation, fine-tuné sur des images de panneaux (6 classes : propre, poussière, neige, fiente, défaut électrique, dommage physique). Grad-CAM pour expliquer chaque prédiction, dashboard Streamlit avec monitoring temps réel."
+      txt:"ResNet-50 + bloc d'attention Squeeze-and-Excitation, fine-tuné sur des images de panneaux (six classes). Le dépôt contient aussi une expérience Grad-CAM d'explicabilité."
     },
     {
       step:'ACTE 3 · LIVRÉ ✅',
       spk:'RÉSULTAT',
-      txt:"93.2% d'accuracy. Déployé en ligne avec chargement automatique du modèle depuis Hugging Face Hub. Upload d'une photo de panneau → classification instantanée + carte de chaleur Grad-CAM. ☀️",
+      txt:"Démo navigateur avec un modèle ONNX et classification de photos. L'expérience Grad-CAM est distincte de cette démo. Les scores de classification ne sont pas des probabilités calibrées. ☀️",
       impact:true
     },
   ]},
@@ -698,6 +684,7 @@ const SCRIPTS = {
 
 const sceneState={0:0,1:0,2:0,3:0,4:0};
 const activeTimers={};
+let sceneTextTimer = null;
 
 function stopAllSceneTimers(){
   Object.keys(activeTimers).forEach(id=>{clearInterval(activeTimers[id]);delete activeTimers[id];});
@@ -729,16 +716,17 @@ function loadScene(p,s){
   document.getElementById(`spk-${p}`).textContent=sc.spk;
   const txtEl=document.getElementById(`txt-${p}`);
   txtEl.innerHTML='<span class="scene-cur"></span>';
-  const msg=sc.txt; let i=0; let typeTimer=null;
-  function type(){if(i<msg.length){txtEl.textContent=msg.substring(0,i+1);i++;SFX.typeChar();typeTimer=setTimeout(type,20);}};
-  txtEl.onclick=()=>{if(typeTimer){clearTimeout(typeTimer);txtEl.textContent=msg;typeTimer=null;txtEl.onclick=null;}};
-  type();
+  const msg=sc.txt; let i=0;
+  clearTimeout(sceneTextTimer); sceneTextTimer=null;
+  function type(){if(i<msg.length){txtEl.textContent=msg.substring(0,i+1);i++;SFX.typeChar();sceneTextTimer=setTimeout(type,20);}};
+  txtEl.onclick=()=>{if(sceneTextTimer){clearTimeout(sceneTextTimer);txtEl.textContent=msg;sceneTextTimer=null;txtEl.onclick=null;}};
+  if(reduceMotion) txtEl.textContent=msg; else type();
   const imp=document.getElementById(`imp-${p}`);
   const tags=document.getElementById(`tags-${p}`);
   const live=document.getElementById(`live-${p}`);
   if(imp) imp.style.display=sc.impact?'flex':'none';
   if(tags) tags.style.display=sc.impact?'flex':'none';
-  if(live) live.style.display=sc.impact?'flex':'none';
+  if(live) live.style.display='flex';
   const prog=document.getElementById(`prog-${p}`);
   if(prog)[...prog.children].forEach((d,i)=>{d.className='rpg-dot'+(i<s?' done':i===s?' current':'');});
   document.getElementById(`prev-${p}`).disabled=s===0;
@@ -928,13 +916,13 @@ window.navToSection = function(targetId){
   const el = document.getElementById(targetId);
   if(!el) return;
   SFX.nav();
-  el.scrollIntoView({behavior:'smooth', block:'start'});
+  el.scrollIntoView({behavior:reduceMotion?'auto':'smooth', block:'start'});
 };
 
 // ════════════════════════════════════════════════════
 // BOOT SEQUENCE
 // ════════════════════════════════════════════════════
-const bootMsgs=['LOADING CHARACTER DATA...','CONNECTING TO SNOWFLAKE DB...','RUNNING ML PIPELINE...','RENDERING PIXEL ART...','READY!'];
+const bootMsgs=['CHARGEMENT DES CONTENUS...','PRÉPARATION DES VISUELS...','AFFICHAGE DES PROJETS...','PRÉPARATION DE LA NAVIGATION...','PRÊT !'];
 let bootPct=0;
 
 function bootTick(){
@@ -964,6 +952,7 @@ document.addEventListener('keydown',unlockAudio);
 // CURSOR
 // ════════════════════════════════════════════════════
 function initCursor(){
+  if (reduceMotion || window.matchMedia('(pointer: coarse)').matches) return;
   const curDot=document.getElementById('cur'),curRing=document.getElementById('cur2');
   let mx=0,my=0,rx=0,ry=0;
   document.addEventListener('mousemove',e=>{
@@ -1086,11 +1075,12 @@ document.addEventListener('keydown', (e) => {
 // ════════════════════════════════════════════════════
 setTimeout(()=>{
   initAllCanvases();
-  initSkillDots();
   initRPGScenes();
   initCursor();
   initExpBar();
   initReveal();
   initParticles();
-  bootTick();
+  const soundButton = document.getElementById('sound-btn');
+  if(soundButton) soundButton.innerHTML = SVG_SOUND_OFF;
+  if(reduceMotion) skipBoot(); else bootTick();
 },250);
