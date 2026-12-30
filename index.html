@@ -10,20 +10,20 @@
 <meta property="og:description" content="Diplômée M2 Data &amp; IA. Ex-alternante Sanofi / Adragos Pharma. Python · Power BI · Snowflake. Disponible en CDI.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sanaenajimi.github.io/">
-<meta property="og:image" content="https://sanaenajimi.github.io/preview.png">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<noscript><style>#boot{display:none!important}.reveal{opacity:1!important;transform:none!important}body,a,button{cursor:auto!important}</style></noscript>
 </head>
 <body>
 
 <!-- ══ BOOT SCREEN ══ -->
-<div id="boot">
+<div id="boot" aria-label="Introduction visuelle">
   <canvas id="boot-char" style="image-rendering:pixelated;width:120px;height:168px" width="40" height="56"></canvas>
   <div class="boot-title">SANAE.EXE</div>
   <div class="boot-bar-wrap"><div class="boot-bar-fill" id="boot-fill"></div></div>
-  <div class="boot-text" id="boot-msg">INITIALIZING DATA PIPELINE...</div>
+  <div class="boot-text" id="boot-msg">CHARGEMENT DU PORTFOLIO...</div>
   <button class="boot-skip" onclick="skipBoot()">⏩ SKIP INTRO</button>
 </div>
 
@@ -47,7 +47,7 @@
     <li><a href="#contact" onclick="navToSection('contact')">CONTACT</a></li>
   </ul>
   <div class="nav-right">
-    <button id="sound-btn" onclick="toggleSound()" title="Activer / couper le son" aria-label="Son">
+    <button id="sound-btn" class="muted" onclick="toggleSound()" title="Activer / couper le son" aria-label="Activer le son" aria-pressed="false">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
     </button>
     <a href="mailto:najimi.sanae21@gmail.com" class="nav-mail" title="M'envoyer un email" aria-label="Email">
@@ -55,7 +55,7 @@
     </a>
     <div class="nav-badge">▷ DISPONIBLE CDI</div>
   </div>
-</nav>
+<a class="mobile-project-link" href="#projects">PROJETS</a></nav>
 
 <!-- ══ HERO ══ -->
 <section id="hero">
@@ -83,9 +83,9 @@
         <a href="#contact" class="btn-ghost" onclick="navToSection('contact')">CONTACTER</a>
       </div>
       <div class="hstats">
-        <div><div class="hstat-v">99%</div><div class="hstat-l">Temps de<br>traitement gagné</div></div>
+        <div><div class="hstat-v">99%</div><div class="hstat-l">Temps gagné<br>Snowflake (arrondi)</div></div>
         <div><div class="hstat-v">96</div><div class="hstat-l">Requêtes<br>automatisées</div></div>
-        <div><div class="hstat-v">26+</div><div class="hstat-l">Rapports PBI<br>migrés</div></div>
+        <div><div class="hstat-v">50+</div><div class="hstat-l">Indicateurs<br>Power BI</div></div>
       </div>
     </div>
 
@@ -182,28 +182,28 @@
 
     <div class="skill-universe reveal">
       <div class="skill-cat-header"> DATA  &amp; PIPELINES</div>
-      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-icon">🐍</span><div class="skill-name">PYTHON</div><div class="skill-level">· 89/100</div><div class="skill-dots" id="sd-py"></div></div>
-      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">CLOUD</span><span class="skill-icon">❄️</span><div class="skill-name">SNOWFLAKE</div><div class="skill-level">· 75/100</div><div class="skill-dots" id="sd-sf"></div></div>
-      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">DB</span><span class="skill-icon">🐘</span><div class="skill-name">SQL / POSTGRESQL</div><div class="skill-level">· 69/100</div><div class="skill-dots" id="sd-sql"></div></div>
-      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-cat">ETL</span><span class="skill-icon">🔄</span><div class="skill-name">PANDAS / ETL</div><div class="skill-level">· 93/100</div><div class="skill-dots" id="sd-etl"></div></div>
+      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-icon">🐍</span><div class="skill-name">PYTHON</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">CLOUD</span><span class="skill-icon">❄️</span><div class="skill-name">SNOWFLAKE</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">DB</span><span class="skill-icon">🐘</span><div class="skill-name">SQL / POSTGRESQL</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-cat">ETL</span><span class="skill-icon">🔄</span><div class="skill-name">PANDAS / ETL</div><div class="skill-level">Pratique / projets</div></div>
 
       <div class="skill-cat-header">📊 BUSINESS INTELLIGENCE</div>
-      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">BI</span><span class="skill-icon">📊</span><div class="skill-name">POWER BI</div><div class="skill-level">· 95/100</div><div class="skill-dots" id="sd-pbi"></div></div>
-      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">FORMULA</span><span class="skill-icon">∑</span><div class="skill-name">DAX</div><div class="skill-level">· 89/100</div><div class="skill-dots" id="sd-dax"></div></div>
-      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">QUERY</span><span class="skill-icon">⚙️</span><div class="skill-name">POWER QUERY M</div><div class="skill-level">· 85/100</div><div class="skill-dots" id="sd-pq"></div></div>
-      <div class="skill-card" style="--dot-color:var(--orange)"><span class="skill-cat">PHARMA</span><span class="skill-icon">💊</span><div class="skill-name">GxP / BPF REPORTING</div><div class="skill-level">· 90/100</div><div class="skill-dots" id="sd-gxp"></div></div>
+      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">BI</span><span class="skill-icon">📊</span><div class="skill-name">POWER BI</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">FORMULA</span><span class="skill-icon">∑</span><div class="skill-name">DAX</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--purple)"><span class="skill-cat">QUERY</span><span class="skill-icon">⚙️</span><div class="skill-name">POWER QUERY M</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--orange)"><span class="skill-cat">PHARMA</span><span class="skill-icon">💊</span><div class="skill-name">GxP / BPF REPORTING</div><div class="skill-level">Pratique / projets</div></div>
 
       <div class="skill-cat-header">🤖 MACHINE LEARNING &amp; AI</div>
-      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">ML</span><span class="skill-icon">🤖</span><div class="skill-name">SCIKIT-LEARN</div><div class="skill-level">· 84/100</div><div class="skill-dots" id="sd-sk"></div></div>
-      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">BOOST</span><span class="skill-icon">🌲</span><div class="skill-name">XGBOOST / RF</div><div class="skill-level">· 82/100</div><div class="skill-dots" id="sd-xgb"></div></div>
-      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">VISION</span><span class="skill-icon">👁️</span><div class="skill-name">CNN / NLP / Computer vision</div><div class="skill-level">· 76/100</div><div class="skill-dots" id="sd-cnn"></div></div>
-      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">NLP</span><span class="skill-icon">🧠</span><div class="skill-name">RAG / LANGCHAIN / LLAMA</div><div class="skill-level">· 75/100</div><div class="skill-dots" id="sd-rag"></div></div>
+      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">ML</span><span class="skill-icon">🤖</span><div class="skill-name">SCIKIT-LEARN</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">BOOST</span><span class="skill-icon">🌲</span><div class="skill-name">XGBOOST / RF</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">VISION</span><span class="skill-icon">👁️</span><div class="skill-name">CNN / NLP / Computer vision</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--pink)"><span class="skill-cat">NLP</span><span class="skill-icon">🧠</span><div class="skill-name">RAG / LANGCHAIN / LLAMA</div><div class="skill-level">Pratique / projets</div></div>
 
       <div class="skill-cat-header">🌐 FULLSTACK &amp; DEVOPS</div>
-      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">FRONT</span><span class="skill-icon">⚛️</span><div class="skill-name">REACT / FLASK</div><div class="skill-level">· 76/100</div><div class="skill-dots" id="sd-react"></div></div>
-      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">CI/CD</span><span class="skill-icon">🐙</span><div class="skill-name">GITHUB ACTIONS</div><div class="skill-level">· 72/100</div><div class="skill-dots" id="sd-cicd"></div></div>
-      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">INFRA</span><span class="skill-icon">🐳</span><div class="skill-name">DOCKER (EN COURS)</div><div class="skill-level">· 57/100</div><div class="skill-dots" id="sd-docker"></div></div>
-      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-cat">AUTO</span><span class="skill-icon">⚡</span><div class="skill-name">PYAUTOGUI / OCR / SAP</div><div class="skill-level">· 80/100</div><div class="skill-dots" id="sd-sap"></div></div>
+      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">FRONT</span><span class="skill-icon">⚛️</span><div class="skill-name">REACT / FLASK</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">CI/CD</span><span class="skill-icon">🐙</span><div class="skill-name">GITHUB ACTIONS</div><div class="skill-level">Pratique / projets</div></div>
+      <div class="skill-card" style="--dot-color:var(--teal)"><span class="skill-cat">INFRA</span><span class="skill-icon">🐳</span><div class="skill-name">DOCKER (EN COURS)</div><div class="skill-level">En formation</div></div>
+      <div class="skill-card" style="--dot-color:var(--lime)"><span class="skill-cat">AUTO</span><span class="skill-icon">⚡</span><div class="skill-name">PYAUTOGUI / OCR / SAP</div><div class="skill-level">Pratique / projets</div></div>
     </div>
 
     <div class="lang-grid reveal">
@@ -250,7 +250,7 @@
     <div class="project-tabs reveal">
       <button class="proj-tab active" onclick="switchProject(0)"><span class="proj-num">PROJET 01</span><span class="proj-name">⚙️ SAP AUTO</span></button>
       <button class="proj-tab" onclick="switchProject(1)"><span class="proj-num">PROJET 02</span><span class="proj-name">❄️ SNOWFLAKE</span></button>
-      <button class="proj-tab" onclick="switchProject(2)"><span class="proj-num">PROJET 03</span><span class="proj-name">🫁 CANCER CV</span></button>
+      <button class="proj-tab" onclick="switchProject(2)"><span class="proj-num">PROJET 03</span><span class="proj-name">🫁 PULMOIA</span></button>
       <button class="proj-tab" onclick="switchProject(3)"><span class="proj-num">PROJET 04</span><span class="proj-name">🎥 FOCUSLENS</span></button>
       <button class="proj-tab" onclick="switchProject(4)"><span class="proj-num">PROJET 05</span><span class="proj-name">☀️ SOLARLENS</span></button>
     </div>
@@ -270,13 +270,13 @@
             <div class="scene-text" id="txt-0"><span class="scene-cur"></span></div>
           </div>
           <div class="proj-impact-bar" id="imp-0" style="display:none">
-            <div class="proj-impact-item"><div class="proj-impact-v">35h→15m</div><div class="proj-impact-l">EXTRACTION SAP</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">100%</div><div class="proj-impact-l">AUTO DAILY</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">0</div><div class="proj-impact-l">ERREUR HUMAINE</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">90m→5m</div><div class="proj-impact-l">EXTRACTION SAP / JOUR</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">94%</div><div class="proj-impact-l">TEMPS GAGNÉ (ARRONDI)</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">BI</div><div class="proj-impact-l">REPORTING GMAO</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">OCR+YAML</div><div class="proj-impact-l">STACK TECH</div></div>
           </div>
           <div class="proj-tags" id="tags-0" style="display:none">
-            <span class="ptag">Python</span><span class="ptag">PyAutoGUI</span><span class="ptag">Tesseract OCR</span><span class="ptag">YAML Config</span><span class="ptag">SAP IH06/IH08</span><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">SharePoint</span>
+            <span class="ptag">Python</span><span class="ptag">PyAutoGUI</span><span class="ptag">Tesseract OCR</span><span class="ptag">YAML Config</span><span class="ptag">SAP GUI</span><span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">SharePoint</span>
           </div>
           <div class="rpg-controls">
             <div class="rpg-progress" id="prog-0"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
@@ -301,13 +301,13 @@
             <div class="scene-text" id="txt-1"><span class="scene-cur"></span></div>
           </div>
           <div class="proj-impact-bar" id="imp-1" style="display:none">
-            <div class="proj-impact-item"><div class="proj-impact-v">-99%</div><div class="proj-impact-l">TEMPS GAGNÉ</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">35h→15m</div><div class="proj-impact-l">EXTRACTION SNOWFLAKE</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">96</div><div class="proj-impact-l">REQUÊTES AUTO</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">26</div><div class="proj-impact-l">RAPPORTS PBI</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">99%</div><div class="proj-impact-l">TEMPS GAGNÉ (ARRONDI)</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">∥</div><div class="proj-impact-l">PARALLÉLISME</div></div>
           </div>
           <div class="proj-tags" id="tags-1" style="display:none">
-            <span class="ptag">Python</span><span class="ptag">Snowflake</span><span class="ptag">Power BI</span><span class="ptag">M Query Parser</span><span class="ptag">asyncio</span><span class="ptag">GxP/BPF</span><span class="ptag">Sanofi→Adragos</span>
+            <span class="ptag">Python</span><span class="ptag">Snowflake</span><span class="ptag">Power BI</span><span class="ptag">Power Query M</span><span class="ptag">SQL</span><span class="ptag">GxP/BPF</span><span class="ptag">Sanofi→Adragos</span>
           </div>
           <div class="rpg-controls">
             <div class="rpg-progress" id="prog-1"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
@@ -332,16 +332,16 @@
             <div class="scene-text" id="txt-2"><span class="scene-cur"></span></div>
           </div>
           <div class="proj-impact-bar" id="imp-2" style="display:none">
-            <div class="proj-impact-item"><div class="proj-impact-v">4</div><div class="proj-impact-l">MODÈLES ML</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">ResNet50</div><div class="proj-impact-l">MEILLEUR</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">5</div><div class="proj-impact-l">MODÈLES ÉTUDIÉS</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">FUSION</div><div class="proj-impact-l">IMAGE + TABULAIRE</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">JSRT</div><div class="proj-impact-l">DATASET</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">LIVE</div><div class="proj-impact-l">RENDER DEPLOY</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">LIMITES</div><div class="proj-impact-l">ÉVALUATION CRITIQUE</div></div>
           </div>
           <div class="proj-tags" id="tags-2" style="display:none">
-            <span class="ptag">CNN</span><span class="ptag">ResNet50</span><span class="ptag">XGBoost</span><span class="ptag">Random Forest</span><span class="ptag">JSRT Dataset</span><span class="ptag">Streamlit</span><span class="ptag">Render</span><span class="ptag">GitHub Actions</span>
+            <span class="ptag">CNN</span><span class="ptag">XGBoost</span><span class="ptag">Random Forest</span><span class="ptag">Régression logistique</span><span class="ptag">JSRT</span><span class="ptag">Évaluation</span>
           </div>
           <div class="rpg-controls">
-            <div class="rpg-progress" id="prog-2"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
+            <div class="project-direct-links"><a href="https://github.com/Sanaenajimi/PulmoIA" target="_blank" rel="noopener">Voir le rapport (prototype de recherche)</a></div><div class="rpg-progress" id="prog-2"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
             <div class="rpg-nav-btns">
               <button class="rpg-btn" id="prev-2" onclick="prevScene(2)" disabled>◀ RETOUR</button>
               <button class="rpg-btn primary" id="next-2" onclick="nextScene(2)">SUIVANT ▶</button>
@@ -363,17 +363,17 @@
             <div class="scene-text" id="txt-3"><span class="scene-cur"></span></div>
           </div>
           <div class="proj-impact-bar" id="imp-3" style="display:none">
-            <div class="proj-impact-item"><div class="proj-impact-v">468</div><div class="proj-impact-l">LANDMARKS</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">98,08%</div><div class="proj-impact-l">RAPPEL YEUX FERMÉS (IMAGES)</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">EAR/MAR</div><div class="proj-impact-l">MÉTRIQUES</div></div>
             <div class="proj-impact-item"><div class="proj-impact-v">PERCLOS</div><div class="proj-impact-l">SOMNOLENCE</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">LIVE</div><div class="proj-impact-l">STREAMLIT</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">CNN</div><div class="proj-impact-l">DÉMO NAVIGATEUR</div></div>
           </div>
           <div class="proj-tags" id="tags-3" style="display:none">
             <span class="ptag">Python</span><span class="ptag">OpenCV</span><span class="ptag">MediaPipe FaceMesh</span><span class="ptag">CNN PyTorch</span><span class="ptag">Streamlit</span><span class="ptag">streamlit-webrtc</span><span class="ptag">Analyse temporelle</span><span class="ptag">Hystérésis</span><span class="ptag">Calibration auto</span>
           </div>
           <div class="proj-live-wrap" id="live-3" style="display:none">
-            <a href="https://focuslens.streamlit.app" target="_blank" rel="noopener" class="rpg-btn primary" style="text-decoration:none;display:inline-block">🚀 OUVRIR L'APP LIVE</a>
-            <span class="proj-live-hint">Caméra en direct (navigateur) ou upload vidéo → pipeline complet → rapport d'attention</span>
+            <a href="https://sanaenajimi.github.io/focuslens_app/" target="_blank" rel="noopener" class="rpg-btn primary" style="text-decoration:none;display:inline-block">🚀 OUVRIR L'APP LIVE</a>
+            <a class="rpg-btn" href="https://github.com/Sanaenajimi/focuslens_app" target="_blank" rel="noopener">CODE SOURCE</a><span class="proj-live-hint">Prototype expérimental ; essai à l’arrêt. Les métriques sur images ne valident pas la détection en conduite.</span>
           </div>
           <div class="rpg-controls">
             <div class="rpg-progress" id="prog-3"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
@@ -398,17 +398,17 @@
             <div class="scene-text" id="txt-4"><span class="scene-cur"></span></div>
           </div>
           <div class="proj-impact-bar" id="imp-4" style="display:none">
-            <div class="proj-impact-item"><div class="proj-impact-v">93.2%</div><div class="proj-impact-l">ACCURACY</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">6</div><div class="proj-impact-l">CLASSES DÉFAUTS</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">Grad-CAM</div><div class="proj-impact-l">EXPLICABILITÉ</div></div>
-            <div class="proj-impact-item"><div class="proj-impact-v">LIVE</div><div class="proj-impact-l">STREAMLIT</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">ResNet-50</div><div class="proj-impact-l">MODÈLE</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">6</div><div class="proj-impact-l">CLASSES D’IMAGES</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">Grad-CAM</div><div class="proj-impact-l">EXPÉRIENCE HORS DÉMO</div></div>
+            <div class="proj-impact-item"><div class="proj-impact-v">ONNX</div><div class="proj-impact-l">DÉMO NAVIGATEUR</div></div>
           </div>
           <div class="proj-tags" id="tags-4" style="display:none">
             <span class="ptag">PyTorch</span><span class="ptag">ResNet-50</span><span class="ptag">Squeeze-and-Excitation</span><span class="ptag">Grad-CAM</span><span class="ptag">Streamlit</span><span class="ptag">Plotly</span><span class="ptag">Hugging Face Hub</span><span class="ptag">ONNX</span>
           </div>
           <div class="proj-live-wrap" id="live-4" style="display:none">
-            <a href="https://solarlens.streamlit.app" target="_blank" rel="noopener" class="rpg-btn primary" style="text-decoration:none;display:inline-block">🚀 OUVRIR L'APP LIVE</a>
-            <span class="proj-live-hint">Upload d'une photo de panneau → classification + Grad-CAM</span>
+            <a href="https://sanaenajimi.github.io/Solarlens/" target="_blank" rel="noopener" class="rpg-btn primary" style="text-decoration:none;display:inline-block">🚀 OUVRIR L'APP LIVE</a>
+            <a class="rpg-btn" href="https://github.com/Sanaenajimi/Solarlens" target="_blank" rel="noopener">CODE SOURCE</a><span class="proj-live-hint">Importer une photo pour une prédiction expérimentale. Le Grad-CAM est disponible dans les expériences du dépôt, pas dans la démo web.</span>
           </div>
           <div class="rpg-controls">
             <div class="rpg-progress" id="prog-4"><div class="rpg-dot current"></div><div class="rpg-dot"></div><div class="rpg-dot"></div></div>
@@ -421,7 +421,7 @@
       </div>
     </div>
 
-    <div class="more-projects reveal">
+    <div class="case-links reveal" aria-label="Études de cas"><h3>Études business &amp; Data (indépendantes, données simulées)</h3><div><a href="https://sanaenajimi.github.io/Dior_Sales_tracker/" target="_blank" rel="noopener">Beauty forecasting</a> · <a href="https://github.com/Sanaenajimi/Dior_Sales_tracker" target="_blank" rel="noopener">Code</a></div><div><a href="https://sanaenajimi.github.io/vca-client-insight-dashboard/" target="_blank" rel="noopener">Client insights</a> · <a href="https://github.com/Sanaenajimi/vca-client-insight-dashboard" target="_blank" rel="noopener">Code</a></div><div><a href="https://sanaenajimi.github.io/AirFrance-Portfolio/" target="_blank" rel="noopener">Flight delays</a> · <a href="https://github.com/Sanaenajimi/AirFrance-Portfolio" target="_blank" rel="noopener">Code</a></div></div><div class="more-projects reveal">
       <div class="more-projects-line"></div>
       <p class="more-projects-text">
         🎮 Et ce n'est qu'un aperçu ! Retrouvez tous mes autres projets data, ML et automatisation sur
@@ -477,7 +477,7 @@
           <div class="t-content">
             <div class="t-co">SANOFI → ADRAGOS PHARMA</div>
             <div class="t-role">Data Analyst / Data Scientist · Alternance (terminée)</div>
-            <p class="t-desc">Pendant mon alternance chez Sanofi puis Adragos Pharma, dans un contexte de transition industrielle, j'ai contribué à plusieurs projets data structurants : refonte de reportings Power BI de production, automatisation d'extractions SAP pour les équipes métier, automatisation de l'extraction de l'historique des données sur Snowflake et rationalisation de sources décisionnelles. Résultats : 99 % de gain de temps pour mon équipe lors de la migration des données, 97 % de gain de temps pour les équipes GMAO grâce à l’automatisation des extractions SAP par Computer Vision, ainsi que la configuration d’un agent IA qui assiste désormais les équipes Qualité dans leurs investigations. </p>
+            <p class="t-desc">Pendant mon alternance chez Sanofi puis Adragos Pharma, j'ai travaillé sur les reportings Power BI, les extractions SAP et la récupération de données Snowflake. Extraction historique Snowflake : 35 heures à 15 minutes pour 96 requêtes (−99,29 % de temps). Extraction SAP pour la GMAO : 90 minutes à 5 minutes par jour (−94,44 % de temps). Regroupement de plus de 50 indicateurs industriels dans Power BI ; configuration d’un agent IA pour les équipes Qualité.</p>
             <div class="t-highlights">
               <span class="t-tag">Power BI · DAX · Power Query</span>
               <span class="t-tag">Python · Computer Vision · OCR</span>
@@ -489,7 +489,7 @@
         </div>
 
         <div class="titem">
-          <div class="t-period">AVR 2025<br>→<br>JUIL 2025</div>
+          <div class="t-period">JUIN 2025<br>→<br>AOÛT 2025</div>
           <div class="titem-dot"></div>
           <div class="t-content">
             <div class="t-co">BALCONY PARIS</div>
@@ -504,7 +504,7 @@
         </div>
 
         <div class="titem">
-          <div class="t-period">AVR 2023<br>→<br>AOÛT 2023</div>
+          <div class="t-period">FÉVR 2023<br>→<br>AOÛT 2023</div>
           <div class="titem-dot"></div>
           <div class="t-content">
             <div class="t-co">MARSA MAROC</div>
@@ -525,12 +525,12 @@
         <div class="edu-card">
           <div class="edu-year">2024 — 2026 · DIPLÔMÉE</div>
           <div class="edu-school">ESLSCA · ESIC</div>
-          <div class="edu-deg">MBA1 Data Science<br>M2 Chef de Projet Data &amp; IA</div>
+          <div class="edu-deg">MBA1 Data Science<br>M2 Chef de Projet Data &amp; IA · Major de promotion, mention Excellent</div>
         </div>
         <div class="edu-card">
           <div class="edu-year">2018 — 2023</div>
           <div class="edu-school">ENCG CASABLANCA</div>
-          <div class="edu-deg">M2 Gestion et analyse financière</div>
+          <div class="edu-deg">Master en gestion financière et comptable</div>
         </div>
         <div class="edu-card">
           <div class="edu-year">EN COURS</div>
@@ -661,7 +661,7 @@
         <div style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border)">
           <div style="font-family:var(--retro);font-size:6px;color:var(--muted);margin-bottom:.5rem">ACHIEVEMENTS</div>
           <div style="display:flex;flex-wrap:wrap;gap:.4rem">
-            <span style="font-family:var(--retro);font-size:6px;padding:.25rem .5rem;background:rgba(184,244,0,.06);border:1px solid rgba(184,244,0,.2);color:var(--lime)">⚡ 99% TIME SAVER</span>
+            <span style="font-family:var(--retro);font-size:6px;padding:.25rem .5rem;background:rgba(184,244,0,.06);border:1px solid rgba(184,244,0,.2);color:var(--lime)">⚡ SNOWFLAKE 35h → 15min</span>
             <span style="font-family:var(--retro);font-size:6px;padding:.25rem .5rem;background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.2);color:#9b80ff">🔬 GXP PHARMA</span>
             <span style="font-family:var(--retro);font-size:6px;padding:.25rem .5rem;background:rgba(6,182,212,.06);border:1px solid rgba(6,182,212,.2);color:var(--teal)">🎓 DOUBLE DIPLÔME</span>
           </div>
