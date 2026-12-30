@@ -634,7 +634,7 @@ const SCRIPTS = {
       txt:"Comparaison de modèles tabulaires (Random Forest, XGBoost, régression logistique) et de deux CNN personnalisés : image seule et fusion image/tabulaire."
     },
     {
-      step:'ACTE 3 · DEPLOYED ✅',
+      step:'ACTE 3 · ANALYSE CRITIQUE',
       spk:'RÉSULTAT',
       txt:"Le rapport met en évidence des fuites et des limites dans les données tabulaires. Les résultats ne valident pas un outil de diagnostic. Étude expérimentale et rapport publics.",
       impact:true
@@ -646,7 +646,7 @@ const SCRIPTS = {
     {
       step:'ACTE 1 · LE CONSTAT',
       spk:'SANAE',
-      txt:"La somnolence et la distraction au volant causent des milliers d'accidents évitables chaque année. Je voulais un outil capable de détecter la fatigue en analysant juste le visage, en temps réel, sans matériel spécialisé."
+      txt:"La fermeture prolongée des yeux est un signal que l’on peut étudier avec la vision par ordinateur. Je voulais expérimenter la détection en temps réel à partir d’une caméra, sans matériel spécialisé."
     },
     {
       step:'ACTE 2 · PIPELINE ROBUSTE ⚡',
@@ -814,8 +814,8 @@ const DLGS = {
     charType:'sanae',
     msgs:[
       "Bonjour, je suis NAJIMI Sanae !",
-      "Je viens de terminer un an d'alternance chez Sanofi / Adragos Pharma : data, automatisation et reporting BI.",
-      "Diplômée et disponible pour un CDI, je vous laisse découvrir mes projets et mon parcours."
+      "Mon alternance chez Sanofi puis Adragos Pharma s’est terminée en septembre 2026 : data, automatisation et reporting BI.",
+      "Majore de promotion de mon M2 Chef de projet Data & IA à l’ESIC, diplômée en octobre 2026 avec mention Excellent, je suis disponible pour un CDI."
     ]
   },
 
@@ -829,7 +829,7 @@ const DLGS = {
     charId:'c-sanae-about',
     charType:'sanae',
     msgs:[
-      "La curiosité et le désir d'apprentissage sont mes carburants.",
+      "Je combine un Master en gestion financière et comptable et un M2 Chef de projet Data & IA pour relier les données aux enjeux métier.",
       "Je cherche un environnement où je peux continuer à progresser et contribuer durablement"
     ]
   },
@@ -844,9 +844,9 @@ const DLGS = {
     charId:'c-sanae-exp',
     charType:'sanae',
     msgs:[
-      "Mon expérience la plus structurante : un an d’alternance en environnement pharmaceutique, chez Sanofi puis Adragos.",
-      "J’y ai travaillé sur Power BI, Snowflake, SAP et plusieurs automatisations Python à fort impact opérationnel.",
-      "Ce contexte m’a appris à être autonome, rigoureuse et orientée résultat."
+      "De septembre 2025 à septembre 2026, j’ai travaillé comme Data Analyst en alternance chez Sanofi puis Adragos Pharma.",
+      "J’ai conçu des tableaux de bord Power BI, automatisé 96 requêtes Snowflake et réduit le temps d’extraction SAP de 90 à 5 minutes par jour.",
+      "Chez Balcony Paris, j’ai aussi travaillé sur la prévision des ventes, le risque d’invendus et l’analyse commerciale dans le secteur de la mode."
     ]
   },
 
@@ -1029,7 +1029,7 @@ window.openCVModal = function(){
   if(!modal || !iframe) return;
   
   // Charge le PDF dans l'iframe modal
-  iframe.src = 'CV_Sanae_Najimi.pdf#view=FitH';
+  iframe.src = 'CV_Sanae_Najimi.pdf?v=20261230#view=FitH';
   
   // Ouvre le modal avec animation
   modal.classList.add('active');
