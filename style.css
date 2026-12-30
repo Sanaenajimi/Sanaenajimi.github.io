@@ -1070,3 +1070,31 @@
     .sticky-cv-text{display:none}
     .sticky-cv-icon{font-size:1.3rem}
   }
+
+/* Accessibilité et consultation mobile : conserver l’identité du portfolio. */
+.mobile-project-link{display:none}
+.project-direct-links{font-size:.8rem;line-height:1.75;color:var(--text);margin:.5rem 0}
+.project-direct-links a,.case-links a{color:var(--lime);text-underline-offset:.2em}
+.case-links{margin:2rem auto 1rem;padding:1.2rem;border:1px solid var(--border);line-height:1.8;background:var(--navy);font-size:.95rem;overflow-wrap:anywhere}
+.case-links h3{margin:0 0 .6rem;color:var(--text);font-size:1.05rem}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+@media (max-width:768px){
+  #about .s-inner,#experience .s-inner,#contact .s-inner{grid-template-columns:minmax(0,1fr)!important;gap:1.5rem!important;padding-left:1rem;padding-right:1rem}
+  #about .s-inner>div:first-child,#experience .s-inner>div:first-child{position:static!important}
+  #about .s-inner>*,#experience .s-inner>*,#contact .s-inner>*{min-width:0}
+  .project-tabs{flex-wrap:wrap}.proj-tab{flex:1 1 32%;min-width:0;white-space:normal}
+  .mobile-project-link{display:block;color:var(--lime);font-size:.8rem;text-decoration:none}
+  nav{padding:.75rem 1rem;gap:.5rem}.nav-badge{display:none}
+  .titem{grid-template-columns:75px 14px minmax(0,1fr)}.titem::before{left:82px}
+  .proj-impact-bar{flex-wrap:wrap}.proj-impact-item{min-width:0;flex:1 1 44%}
+  .rpg-controls{flex-wrap:wrap;gap:.5rem}.clink{overflow-wrap:anywhere}
+  .skill-universe{gap:.65rem}.skill-name,.skill-level{overflow-wrap:anywhere}
+}
+@media (pointer:coarse),(prefers-reduced-motion:reduce){
+  body,a,button,.proj-tab,.skill-card,.cv-modal,.cv-modal-content,.cv-modal-header,.cv-modal-btn,.cv-modal-close{cursor:auto!important}
+  .c-dot,.c-ring{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
